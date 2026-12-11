@@ -1,0 +1,15 @@
+{
+  "name": "Javelinmc",
+  "short_name": "Javelinmc",
+  "description": "Javelinmc",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1621",
+  "theme_color": "#0e1621",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "640x640", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "640x640", "type": "image/png", "purpose": "any" }
+  ]
+}
